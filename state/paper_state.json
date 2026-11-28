@@ -3,33 +3,33 @@
     "BTC": {
       "asset": "BTC",
       "cash_usd": 10271.72,
-      "close": 60495.57,
+      "close": 59858.49,
       "equity_usd": 10271.72,
       "fills": 2,
-      "last_bar_date": "2026-11-26",
+      "last_bar_date": "2026-11-27",
       "open": null,
       "return_pct": 2.72
     },
     "XAUUSD": {
       "asset": "XAUUSD",
       "cash_usd": 12119.69,
-      "close": 3535.8,
-      "equity_usd": 10177.2,
+      "close": 3639.6001,
+      "equity_usd": 10120.17,
       "fills": 1,
-      "last_bar_date": "2026-11-25",
+      "last_bar_date": "2026-11-27",
       "open": {
         "entry_date": "2026-11-17",
         "entry_price": 3858.9211,
         "qty": 0.54937827,
         "side": "short",
-        "stop": 4035.0239438264166,
-        "unrealized_usd": 177.52
+        "stop": 4035.023943826468,
+        "unrealized_usd": 120.49
       },
-      "return_pct": 1.77
+      "return_pct": 1.2
     }
   },
   "currency": "USD",
   "note": "Paper money only. Two 10,000 USD sleeves, S1 Donchian 3R, fills at next open, costs per research protocol. Live from 2026-11-07: flat start, no positions inherited from the backtest.",
-  "updated_at": "2026-11-27T16:44:42Z",
+  "updated_at": "2026-11-28T15:37:24Z",
   "warnings": []
 }
