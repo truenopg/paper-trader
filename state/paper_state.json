@@ -3,40 +3,40 @@
     "BTC": {
       "asset": "BTC",
       "cash_usd": 11263.83,
-      "close": 44770.85,
-      "equity_usd": 10419.73,
+      "close": 45696.65,
+      "equity_usd": 10402.28,
       "fills": 3,
-      "last_bar_date": "2026-12-17",
+      "last_bar_date": "2026-12-18",
       "open": {
         "entry_date": "2026-12-04",
         "entry_price": 52687.1387,
         "qty": 0.01885367,
         "side": "short",
-        "stop": 58200.85825144045,
-        "unrealized_usd": 149.25
+        "stop": 58200.85825144459,
+        "unrealized_usd": 131.8
       },
-      "return_pct": 4.2
+      "return_pct": 4.02
     },
     "XAUUSD": {
       "asset": "XAUUSD",
       "cash_usd": 12119.69,
-      "close": 3734.6001,
-      "equity_usd": 10067.98,
+      "close": 3677.8999,
+      "equity_usd": 10099.13,
       "fills": 1,
-      "last_bar_date": "2026-12-17",
+      "last_bar_date": "2026-12-18",
       "open": {
         "entry_date": "2026-11-17",
         "entry_price": 3858.9211,
         "qty": 0.54937827,
         "side": "short",
-        "stop": 4035.0239438259373,
-        "unrealized_usd": 68.3
+        "stop": 4035.0239438260874,
+        "unrealized_usd": 99.45
       },
-      "return_pct": 0.68
+      "return_pct": 0.99
     }
   },
   "currency": "USD",
   "note": "Paper money only. Two 10,000 USD sleeves, S1 Donchian 3R, fills at next open, costs per research protocol. Live from 2026-11-07: flat start, no positions inherited from the backtest.",
-  "updated_at": "2026-12-18T12:54:20Z",
+  "updated_at": "2026-12-19T12:20:36Z",
   "warnings": []
 }
